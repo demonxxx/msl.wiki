@@ -1,4 +1,4 @@
-Đổi tên db trong file .env và config/database.php
+Rename db file .env & config/database.php
 command line.
 composer install
 php artisan migrate
